@@ -1,5 +1,5 @@
-import React from 'react';
-import { Play, ArrowRight } from 'lucide-react';
+
+import { Play, ArrowRight, Gamepad2,  } from 'lucide-react';
 
 const Hero = () => {
   return (
@@ -16,7 +16,7 @@ const Hero = () => {
             <div className="space-y-8">
               <div className="space-y-4">
                 <div className="inline-block px-4 py-2 bg-gradient-to-r from-red-600/20 to-red-800/20 backdrop-blur-sm rounded-full border border-red-500/30">
-                  <span className="text-red-400 font-medium">Narrative-Driven Racing</span>
+                  <span className="text-red-400 font-medium">Narrative-Driven Gaming</span>
                 </div>
                 <h1 className="text-5xl lg:text-7xl font-bold leading-tight">
                   <span className="bg-gradient-to-r from-white via-red-200 to-red-400 bg-clip-text text-transparent">
@@ -43,23 +43,70 @@ const Hero = () => {
               </div>
             </div>
 
-            {/* Right Content - Stats Cards */}
-            <div className="grid grid-cols-2 gap-6">
-              <div className="bg-gradient-to-br from-red-500/10 to-red-900/5 backdrop-blur-sm rounded-2xl p-6 border border-red-500/20 shadow-lg">
-                <div className="text-3xl font-bold text-white mb-2">1</div>
-                <div className="text-gray-400">Flagship Title</div>
-              </div>
-              <div className="bg-gradient-to-br from-red-500/10 to-red-900/5 backdrop-blur-sm rounded-2xl p-6 border border-red-500/20 shadow-lg mt-8">
-                <div className="text-3xl font-bold text-white mb-2">5</div>
-                <div className="text-gray-400">Team Members</div>
-              </div>
-              <div className="bg-gradient-to-br from-red-500/10 to-red-900/5 backdrop-blur-sm rounded-2xl p-6 border border-red-500/20 shadow-lg -mt-8">
-                <div className="text-3xl font-bold text-white mb-2">100%</div>
-                <div className="text-gray-400">Story-Driven</div>
-              </div>
-              <div className="bg-gradient-to-br from-red-500/10 to-red-900/5 backdrop-blur-sm rounded-2xl p-6 border border-red-500/20 shadow-lg">
-                <div className="text-3xl font-bold text-white mb-2">2024</div>
-                <div className="text-gray-400">Founded</div>
+            {/* Right Content - Cross-Platform Gaming Visual */}
+            <div className="relative">
+              <div className="bg-gradient-to-br from-red-500/10 to-red-900/5 backdrop-blur-sm rounded-3xl p-12 border border-red-500/20 shadow-2xl">
+                <div className="text-center mb-8">
+                  <h3 className="text-2xl font-bold text-white mb-2">Play Everywhere</h3>
+                  <p className="text-gray-400">Cross-platform gaming experiences</p>
+                </div>
+
+                {/* Gaming Platforms Illustration */}
+                <div className="relative h-64 flex items-center justify-center">
+                  {/* Outer Orbit Ring */}
+                  <div className="absolute inset-0 flex items-center justify-center">
+                    <div className="w-52 h-52 rounded-full border-2 border-red-500/20"></div>
+                  </div>
+
+                  {/* Inner Orbit Ring */}
+                  <div className="absolute inset-0 flex items-center justify-center">
+                    <div className="w-36 h-36 rounded-full border border-red-500/10"></div>
+                  </div>
+
+                  {/* Center Controller */}
+                  <div className="absolute inset-0 flex items-center justify-center z-10">
+                    <div className="relative">
+                      <div className="absolute inset-0 bg-red-500/30 blur-2xl rounded-full animate-pulse"></div>
+                      <Gamepad2 className="w-20 h-20 text-red-500 relative z-10" strokeWidth={1.5} />
+                    </div>
+                  </div>
+
+                  {/* Outer Orbit - PC */}
+                  <div className="absolute inset-0 flex items-center justify-center animate-[spin_25s_linear_infinite]">
+                    <div className="absolute top-0 transform hover:scale-110 transition-transform duration-300 animate-[spin_25s_linear_infinite_reverse]">
+                      <div className="bg-gradient-to-br from-gray-700/50 to-gray-900/50 backdrop-blur-sm rounded-xl p-3 border border-gray-600/40 shadow-lg">
+                        
+                      </div>
+                    </div>
+                  </div>
+
+                  {/* Outer Orbit - Xbox (opposite side) */}
+                  <div className="absolute inset-0 flex items-center justify-center animate-[spin_25s_linear_infinite]" style={{ animationDelay: '-12.5s' }}>
+                    <div className="absolute top-0 transform hover:scale-110 transition-transform duration-300 animate-[spin_25s_linear_infinite_reverse]" style={{ animationDelay: '-12.5s' }}>
+                      <div className="bg-gradient-to-br from-green-700/50 to-green-900/50 backdrop-blur-sm rounded-xl p-3 border border-green-600/40 shadow-lg">
+                        
+                      </div>
+                    </div>
+                  </div>
+
+                  {/* Inner Orbit - PlayStation */}
+                  <div className="absolute inset-0 flex items-center justify-center animate-[spin_18s_linear_infinite_reverse]">
+                    <div className="absolute top-0 transform hover:scale-110 transition-transform duration-300 animate-[spin_18s_linear_infinite]">
+                      <div className="bg-gradient-to-br from-blue-700/50 to-blue-900/50 backdrop-blur-sm rounded-xl p-3 border border-blue-600/40 shadow-lg">
+                        
+                      </div>
+                    </div>
+                  </div>
+
+                  {/* Inner Orbit - Mobile (opposite side) */}
+                  <div className="absolute inset-0 flex items-center justify-center animate-[spin_18s_linear_infinite_reverse]" style={{ animationDelay: '-9s' }}>
+                    <div className="absolute top-0 transform hover:scale-110 transition-transform duration-300 animate-[spin_18s_linear_infinite]" style={{ animationDelay: '-9s' }}>
+                      <div className="bg-gradient-to-br from-purple-700/50 to-purple-900/50 backdrop-blur-sm rounded-xl p-3 border border-purple-600/40 shadow-lg">
+                        
+                      </div>
+                    </div>
+                  </div>
+                </div>
               </div>
             </div>
           </div>
