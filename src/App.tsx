@@ -91,36 +91,36 @@ const galleryImages2 = [
 
   const teamMembers = [
     { 
-      name: "Sharath", 
+      name: "Sharath V", 
       role: "Founder & CEO",
       bio: "Former lead at Many game studios, specializing in narrative-driven experiences.",
       image: "https://media.licdn.com/dms/image/v2/D5622AQHiw6oobevJ4A/feedshare-shrink_2048_1536/feedshare-shrink_2048_1536/0/1699525773844?e=1762992000&v=beta&t=l0BwRocjOe2_GfwVOnuUVjgw6JCO8A_h3ThfUHAS-Jw"
     },
     { 
-      name: "Hideo Kojima", 
-      role: "Lead Game Designer",
+      name: "Sreejith R", 
+      role: "Co-founder",
       bio: "Award-winning writer with 10+ years in interactive storytelling.",
       image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCuVxmLmo5ckWRUG3iYpfHyTcqjjSmBXKvGw&s"
     },
     { 
-      name: "Shigeru Miyamoto", 
-      role: "Technical Director",
+      name: "Praveen", 
+      role: "Technical artist",
       bio: "Engine architect with expertise in real-time graphics and performance optimization.",
       image: "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTffpe4-O8qmzCOKYfNI1iHqCdvcEDYy12rU62XM2fF9eIypaqy"
     },
     { 
-      name: "Gabe Newell", 
-      role: "Lead Production Manager",
+      name: "Rohith", 
+      role: "Level Designer",
       bio: "Concept artist and art director with a passion for immersive world-building.",
       image: "https://imageio.forbes.com/specials-images/imageserve/5d8aeadb6de3150009a507c4/0x0.jpg?format=jpg&crop=1046,1046,x297,y45,safe&height=416&width=416&fit=bounds"
     }
   ];
 
   const stats = [
-    { value: "8+", label: "Years Experience", icon: <Clock className="w-6 h-6" /> },
-    { value: "15+", label: "Projects Shipped", icon: <Award className="w-6 h-6" /> },
-    { value: "50+", label: "Team Members", icon: <Users className="w-6 h-6" /> },
-    { value: "Global", label: "Remote Studio", icon: <MapPin className="w-6 h-6" /> }
+    { value: "3+", label: "Years Experience", icon: <Clock className="w-6 h-6" /> },
+    { value: "3+", label: "Projects Shipped", icon: <Award className="w-6 h-6" /> },
+    { value: "10+", label: "Team Members", icon: <Users className="w-6 h-6" /> },
+    { value: "Indian", label: "Remote Studio", icon: <MapPin className="w-6 h-6" /> }
   ];
 
   useEffect(() => {
@@ -700,7 +700,7 @@ const galleryImages2 = [
           <div className="text-center mb-20">
             <h2 className="text-5xl md:text-6xl font-bold mb-6">
               <span className="bg-gradient-to-r from-gray-200 via-red-500 to-gray-200 bg-clip-text text-transparent">
-                Trusted by Industry Partners
+                Our Collaburaters
               </span>
             </h2>
             <p className="text-xl text-gray-500 max-w-3xl mx-auto">
